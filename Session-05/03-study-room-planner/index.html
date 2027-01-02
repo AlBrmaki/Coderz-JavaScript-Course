@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Room Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Study Room Planner</h1>
+      <span class="tag">Library</span>
+    </header>
+
+    <p class="note">Hourly rates in JOD</p>
+    <ul id="schedule"></ul>
+
+    <form id="planner">
+      <label>Hours <input id="hours" type="text" autocomplete="off"></label>
+      <label>Budget (JOD) <input id="budget" type="text" autocomplete="off"></label>
+      <button type="submit">Find a time</button>
+    </form>
+    <p id="result"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

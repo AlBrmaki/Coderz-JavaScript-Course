@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Product Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Live Product Search</h1>
+      <span class="tag">Stationery</span>
+    </header>
+
+    <div class="controls">
+      <label class="field">Search by name <input id="search" type="text" autocomplete="off"></label>
+      <label class="check"><input id="stock" type="checkbox" autocomplete="off"> In stock only</label>
+      <button id="reset" type="button">Reset all</button>
+    </div>
+
+    <p id="count"></p>
+    <ul id="list"></ul>
+    <p id="empty" hidden>No results</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

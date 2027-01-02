@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workshop Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Workshop Booking</h1>
+      <span class="tag">Training centre</span>
+    </header>
+
+    <p class="note">12 JOD per seat <strong>+ 3 JOD per seat with kits</strong></p>
+
+    <form id="booking">
+      <label>Seats <input id="seats" type="text"></label>
+      <label><input id="kit" type="checkbox"> Add kits</label>
+      <button type="submit">Calculate</button>
+    </form>
+    <p id="result"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
