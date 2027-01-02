@@ -23,6 +23,6 @@ function showTotal(event) {
   result.textContent = total + " JOD";
 }
 
-form.addEventListener("input", showTotal); //input work with every single character, but form just on submet.
+form.addEventListener("submit", showTotal); //input work with every single character, but form just on submet.
 seats.addEventListener("input", clearResult);
 kit.addEventListener("input", clearResult);// remove () to reference to the function without call it.
